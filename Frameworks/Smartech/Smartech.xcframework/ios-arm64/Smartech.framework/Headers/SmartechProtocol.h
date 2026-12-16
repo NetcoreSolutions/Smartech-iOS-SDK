@@ -35,6 +35,13 @@
 
 - (void)removeListAndSegmentData;
 
+/**
+ @brief This method is to get the BOD value of the device from Smartech SDK.
+ 
+ @return The BOD value of the device.
+ */
+- (NSNumber * _Nullable)getBOD;
+
 
 @end
 
